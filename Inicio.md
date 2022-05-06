@@ -22,6 +22,8 @@
 
 ## Kraken
 ### Ventajas de Kraken
+1. Tiene una buena integración con archivos de configuración
+2. Permite interactuar con varias instancias de navegadores o móviles al mismo tiempo
 ### Desventajas de Kraken
 1. La documentación de la herramienta es poca
 2. La instalación y puesta en marcha de la herramienta no es sencilla
