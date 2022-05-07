@@ -27,19 +27,4 @@
 ### Desventajas de Kraken
 1. La documentación de la herramienta es poca
 2. La instalación y puesta en marcha de la herramienta no es sencilla
-## Listado de escenarios de pruebas (20) y funcionalidades (5):
-### Funcionalidades:
-* 
 
-### Escenarios de Pruebas:
-* 
-
-## Pruebas con Cypress:
-### Instrucciones para ejecutar los escenarios:
-
-### Resultados:
-
-## Pruebas con Kraken:
-### Instrucciones para ejecutar los escenarios:
-
-### Resultados:
