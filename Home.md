@@ -1,1 +1,45 @@
-Welcome to the e2e-tests-grupo10 wiki!
+# Equipo:
+* Andrés Ramírez Restrepo
+* Carlos Andrés García Aljure
+* Iván Darío Chacón Uribe
+* Sebastián Mateo Aya Trejos
+
+# Menu de la entrega:
+
+## Pros y Contras de las herramientas utilizadas:
+### Ventajas de Cypress
+1. LA construcción de pruebas End to End se realizan de manera sencilla
+2. La visualización de cómo la herramienta ejecuta el paso a pasos de las pruebas es una funcionalidad interactiva poderosa 
+3. La herramienta genera artefactos como capturas de pantallas o logs, lo que permite identificar el proceso ejecutado
+4. La herramienta facilita la realización de debug a las pruebas, dado que esta almacena cada acción realizada
+5. La documentación de la herramienta es amplia, tanto en teoría como ejemplos prácticos
+6. La herramienta permite optimizar los recursos computacionales, dado que permite ejecutarse en modo headless, es decir que no haya visualización de la interfaz gráfica
+### Desventajas de Cypress
+1. La herramienta está muy acoplada con Javascript, por ende, si el tester no conoce el lenguaje, no podrá user Cypress
+2. Dado lo anterior, se requiere una curva de aprendizaje alta
+3. Presenta limitantes a la hora de interactuar con la etiqueta <iframe> de HTML
+4. De acuerdo a la documentación, los navegadores Safari e Internet Explorer no son soportados por la herramienta
+
+## Kraken
+### Ventajas de Kraken
+1. Tiene una buena integración con archivos de configuración
+2. Permite interactuar con varias instancias de navegadores o móviles al mismo tiempo
+### Desventajas de Kraken
+1. La documentación de la herramienta es poca
+2. La instalación y puesta en marcha de la herramienta no es sencilla
+## Listado de escenarios de pruebas (20) y funcionalidades (5):
+### Funcionalidades:
+* 
+
+### Escenarios de Pruebas:
+* 
+
+## Pruebas con Cypress:
+### Instrucciones para ejecutar los escenarios:
+
+### Resultados:
+
+## Pruebas con Kraken:
+### Instrucciones para ejecutar los escenarios:
+
+### Resultados:
