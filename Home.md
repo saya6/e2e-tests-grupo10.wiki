@@ -30,8 +30,8 @@
 2. La instalación y puesta en marcha de la herramienta no es sencilla.
 
 ## Pros y Contras de las herramientas utilizadas (Regresion visual):
-### Ventajas de resemble.js
+### Ventajas de [Resemble.js](https://rsmbl.github.io/Resemble.js/)
 1. ...
-### Desventajas de resemble.js
+### Desventajas de [Resemble.js](https://rsmbl.github.io/Resemble.js/)
 2. ...
 
