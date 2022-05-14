@@ -29,3 +29,9 @@
 1. La documentación de la herramienta es poca.
 2. La instalación y puesta en marcha de la herramienta no es sencilla.
 
+## Pros y Contras de las herramientas utilizadas (Regresion visual):
+### Ventajas de resemble.js
+1. ...
+### Desventajas de resemble.js
+2. ...
+
