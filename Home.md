@@ -33,7 +33,7 @@
 ### Ventajas de [Resemble.js](https://rsmbl.github.io/Resemble.js/)
 1. API facil de usar
 2. Permite la ejecucion desde la linea de comandos
-3. Brinda una notoria potencia al comparra imágenes
+3. Brinda una notoria potencia al comparar imágenes
 ### Desventajas de [Resemble.js](https://rsmbl.github.io/Resemble.js/)
 1. Aunque cuenta con documentación, en algunos casos se queda corta, por lo cual, se hace necesario que esta sea más específica y abarque todos los tópicos existentes
 2. A nivel de código fuente, el manejo de errores de los scripts ejecutados es complejo, dado que no cuenta con métodos que permiten gestionar los errores
