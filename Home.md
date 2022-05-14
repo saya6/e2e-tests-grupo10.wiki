@@ -31,9 +31,8 @@
 
 ## Pros y Contras de las herramientas utilizadas (Regresion visual):
 ### Ventajas de [Resemble.js](https://rsmbl.github.io/Resemble.js/)
-1. Buena documentacion
-2. API facil de usar
-3. Permite la ejecucion desde la linea de comandos
+1. API facil de usar
+2. Permite la ejecucion desde la linea de comandos
 ### Desventajas de [Resemble.js](https://rsmbl.github.io/Resemble.js/)
-2. ...
+1. Aunque cuenta con documentación, en algunos casos se queda corta, por lo cual, se hace necesario que esta sea más específica y abarque todos los tópicos existentes
 
