@@ -11,7 +11,7 @@ Los escenarios incluyeron las siguientes funcionalidades:
 * Creación de posts
 * Creación de tags
 * Creación de miembros
-* Edición de miembros
+* Creación de páginas
 
 ### Generación de datos
 
