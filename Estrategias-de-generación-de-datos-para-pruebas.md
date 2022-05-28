@@ -1,17 +1,14 @@
 # Descripción de estrategias para generación de datos para los escenarios de pruebas
 
-Para la generación de los 120 escenarios de pruebas, se realizó la siguiente distribución
+Para la generación de los escenarios de pruebas, se realizó la siguiente distribución
 
-* 40 Casos con pool de datos a priori
-* 40 Casos con pool de datos pseudoaleatorios
-* 40 Casos con datos aleatorios
+* 10 Casos con pool de datos a priori
+* 10 Casos con pool de datos pseudoaleatorios
+* 10 Casos con datos aleatorios
 
 Los escenarios incluyeron las siguientes funcionalidades:
 
 * Creación de posts
-* Creación de tags
-* Creación de miembros
-* Creación de páginas
 
 ### Generación de datos
 
